@@ -1,0 +1,86 @@
+/* === СТРАНИЦА НАЧИНОК === */
+
+
+.fillings-page h1 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #323232;
+}
+
+.fillings-intro {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+/* === КАРТОЧКА НАЧИНКИ  === */
+.filling-card {
+  display: flex;
+  margin-bottom: 80px;
+  border-radius: 36px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  background: white;
+  max-height: 500px;         
+  min-height: 380px;
+  gap: 20px;
+}
+
+.filling-card:nth-child(odd) { flex-direction: row; }
+.filling-card:nth-child(even) { flex-direction: row-reverse; }
+
+/* === КАРТИНКА  */
+.filling-img {
+  flex: 1;
+  min-width: 45%;
+  overflow: hidden;
+  padding: 0;
+}
+
+.filling-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;          
+  object-position: center;     
+  display: block;
+}
+
+/* При row-reverse  */
+.filling-card:nth-child(even) .filling-img {
+  justify-content: flex-end;
+}
+
+/* === ИНФОРМАЦИЯ === */
+.filling-info {
+  flex: 1;
+  min-width: 45%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 12px;
+  overflow: hidden;
+}
+
+.filling-info h2 {
+  color: #d98695;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.filling-info p {
+  margin: 0;
+  line-height: 1.5;
+  font-size: 1rem; 
+}
+
+.filling-info p:first-of-type {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.filling-info strong {
+  display: block;
+  margin-top: 8px;
+}
+

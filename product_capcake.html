@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name ="description" content="Домашняя выпечка с доставкой в Самаре. Производство тортов на заказ, бенто-тортов, трайфлов и панкейков, меренговых рулетов, изделий из зефира.">
+  <title>Кондитерская tooSweet - Капкейки с инжиром и малиной</title>
+    <link rel="stylesheet" href="css/styles.css">
+	<link rel="stylesheet" href="css/product.css">
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+	<script src="js/product.js" defer></script>
+  <script src="js/slider.js" defer></script>
+  <script src="js/images.js" defer></script>
+</head>
+<body>
+    <header>
+      <a href="index.html">
+        <img src="img/logo.png" alt="Логотип кондитерской" width="150" height="100">
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">О нас</a></li>
+          <li><a href="notwork.html">Акции</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="notwork.html">Доставка</a></li>
+          <li><a href="notwork.html">Контакты</a></li>
+          <li><a href="notwork.html">FAQ</a></li>
+          <li><a href="cart.html"><img src="img/cart.png" alt="Корзина" width="45" height="45"></a></li>
+        </ul>
+      </nav>
+    </header>
+  <main>
+    <div>
+      <h1 class="product-header">Капкейки с инжиром и малиной</h1>
+    </div>
+    <div class="product-content">
+      <div class="product-gallery">
+        <div class="product-main-image">
+          <img src="img/cake_6.jpg" alt="Основное фото капкейка с инжиром и малиной" width="400" height="400">
+        </div>
+        <div class="product-thumbnails">
+          <img src="img/cake_6.jpg" alt="Фото капкейка с инжиром и малиной 1" width="100" height="100">
+        </div>
+      </div>
+      <div class="product-details">
+        <p class="product-price"><span>350</span> руб./шт</p>
+            <div class="product-description">
+			<h2>Описание капкейков</h2>
+
+			<p>Капкейки оформлены в стиле натуральной элегантности — это сочетание нежного фисташкового крема, свежих ягод и цветов. Подойдут для подарка, праздника или кофейной паузы.</p>
+
+
+			  <h2>Внешний вид и оформление капкейков</h2>
+				<p>Каждый капкейк украшен шапочкой из фисташкового крема, свежей малиной, дольками инжира и миниатюрными цветами гвоздики. Листья эвкалипта придают композиции природную свежесть.</p>
+
+
+			  <h2>Состав оформления капкейков</h2>
+			   <p>
+				  Пшеничная мука, яйца, сахар, сливочное масло,
+				  Фисташковый крем-чиз,
+				  Свежая малина и инжир,
+				  Цветы и листья эвкалипта (декоративные, не для употребления).</p>
+
+
+			</div>
+        <div class="quantity-selector">
+			<h3>Количество капкейков</h2>
+				<ul>
+					<li><input type="radio" id="q4" name="quantity" value="4"> <label for="q4">4</label></li>
+					<li><input type="radio" id="q6" name="quantity" value="6"> <label for="q6">6</label></li>
+					<li><input type="radio" id="q9" name="quantity" value="9"> <label for="q9">9</label></li>
+				</ul>
+        <span class="error-msg err-quantity"></span>
+        </div>
+        <div class="product-comment">
+          <h3>Комментарий к заказу</h2>
+          <p>Если вы желаете добавить другие ягоды на трайфлы или изменить оформление, можете указать в этом поле.</p>
+          <textarea name="comment" rows="4" cols="30"></textarea>
+        </div>
+        <div class="product-add">
+          <button type="button" class="btn-cart" data-product-id="cupcakes-fig-raspberry">Добавить в корзину</button>
+        </div>
+    </div>
+  </div>
+    <div class="slider-section">
+    <div  class="slider-header">
+      <h2>Похожие кондитерские изделия</h2>
+    </div>
+    <div class="slider">
+		<button class="slider-arrow prev" aria-label="Назад">
+		  <img src="img/arrow.png" alt="Назад" style="transform: rotate(180deg);">
+		</button>
+      <div class="slider-wrapper">
+        <div class="slider-track">
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/bento_barash.jpg" alt="Торт Смешарик Бараш" width="250" height="250"></div>
+              <div class="product-info"><a href="notwork.html" class="product-title">Торт Смешарик Бараш</a>
+                <p class="product-price">2500 руб.</p>
+				</div>
+              <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/cake_minion2.jpg" alt="Торт Миньон" width="250" height="250"></div>
+              <div class="product-info"><a href="notwork.html" class="product-title">Торт Миньон</a>
+              <p class="product-price">2500 руб.</p>
+              </div>
+				<button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/cake_spongbob.jpg" alt="Торт Губка Боб" width="250" height="250"></div>
+              <div class="product-info"><a href="notwork.html" class="product-title">Торт Губка Боб</a>
+                <p class="product-price">2500 руб.</p>
+              </div>
+			<button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>	
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/cake_8.jpg" alt="Бенто торт маме с цветами" width="250" height="250"></div>
+              <div class="product-info"><a href="notwork.html" class="product-title">Бенто торт Маме с цветами</a>
+              <p class="product-price">300 руб.</p>
+              </div>
+            
+            <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+          </div>
+        </div>
+      </div>
+	<button class="slider-arrow next" aria-label="Вперед">
+		  <img src="img/arrow.png" alt="Вперед">
+		</button>
+    </div>
+  </div>
+  <div class="slider-header">
+    <h2>Памятка о правилах оформления заказа</h2>
+    <p>При оформлении заказа необходимо указать номер телефона или контакт в Telegram. В ближайшее время с вами свяжутся, чтобы уточнить детали заказа. Когда торт будет готов, вам будет отправлено его фото.</p>
+  </div>
+  </main>
+  <footer>
+  <div class="footer-block">
+      <p class="footer-title">Контакты</p>
+      <address class="footer-address">
+        <p>Телефон: +7 (937) 123-45-67</p>
+        <p>Email: info@toosweet.com</p>
+      </address>
+	 </div>
+	 <div class="footer-block">
+      <p class="footer-title">Адрес</p>
+      <address class="footer-address">
+        <p>г. Самара, Московское шоссе, д. 34</p>
+      </address>
+	  </div>
+      <div class="footer-block">  
+	  <p class="footer-title">Мы в социальных сетях</p>
+      <div class="footer-address">
+        <p>Instagram: <a href="https://instagram.com/toosweet">toosweet</a></p>
+        <p>Telegram: <a href="https://t.me/toosweet">toosweet</a></p>
+        <p>VK: <a href="https://vk.com/toosweet">toosweet</a></p>
+      </div>
+	  </div>
+	  
+  </footer>
+
+</body>
+</html>

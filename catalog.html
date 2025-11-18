@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name ="description" content="Домашняя выпечка с доставкой в Самаре. Производство тортов на заказ, бенто-тортов, трайфлов и капкейков, меренговых рулетов, изделий из зефира.">
+  <title>Кондитерская tooSweet - Каталог вкусной выпечки</title>
+  	<link rel="stylesheet" href="css/styles.css">
+	<link rel="stylesheet" href="css/catalog.css">
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+      <a href="index.html">
+        <img src="img/logo.png" alt="Логотип кондитерской" width="150" height="100">
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">О нас</a></li>
+          <li><a href="notwork.html">Акции</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="notwork.html">Доставка</a></li>
+          <li><a href="notwork.html">Контакты</a></li>
+          <li><a href="notwork.html">FAQ</a></li>
+          <li><a href="cart.html"><img src="img/cart.png" alt="Корзина" width="45" height="45"></a></li>
+        </ul>
+      </nav>
+    </header>
+  <main>
+      <h1>Каталог кондитерских изделий</h1>
+    <div class="controls">
+      <input type="text" name="search" placeholder="Поиск по каталогу..." class="search">
+      <div class="searh-sort">
+	  <select class="sort">
+        <option value="popularity">По популярности</option>
+        <option value="price-asc">Цена: по возрастанию</option>
+        <option value="price-desc">Цена: по убыванию</option>
+      </select>
+	  </div>
+	<div class="small-banner">
+        <a href="paddings.html"><img src="img/paddings.jpg" alt="Разнообразие начинок" width="600" height="200">
+        <span>Хотите узнать больше о наших начинках? Узнайте здесь!</span> </a>
+	</div>
+  </div>
+  <div class="layout">
+  <div class="filters">
+    <p class="filters-title">Фильтры</p>
+	
+    <div class="group">
+      <p>Цена</p>
+			<div class="price">
+          <input type="text" placeholder="От"> — <input type="text" placeholder="До">
+        </div>
+    </div>
+    <div class="group">
+      <p>Разделы</p>
+      <ul>
+        <li><input type="checkbox" name="category" value="torts"> Торты</li>
+        <li><input type="checkbox" name="category" value="meringue-rolls"> Меренговые рулеты</li>
+        <li><input type="checkbox" name="category" value="bento"> Бенто</li>
+        <li><input type="checkbox" name="category" value="marshmallow"> Изделия из зефира</li>
+        <li><input type="checkbox" name="category" value="trifles"> Трайфлы</li>
+        <li><input type="checkbox" name="category" value="pancakes"> Капкейки</li>
+      </ul>
+    </div>
+    <div class="group">
+      <p>Кому</p>
+      <ul>
+        <li><input type="checkbox" name="audience" value="woman"> Женщине</li>
+        <li><input type="checkbox" name="audience" value="man"> Мужчине</li>
+        <li><input type="checkbox" name="audience" value="mom"> Маме</li>
+        <li><input type="checkbox" name="audience" value="kids"> Детям</li>
+        <li><input type="checkbox" name="audience" value="teacher"> Учителю</li>
+      </ul>
+    </div>
+    <div class="group">
+      <p>События</p>
+      <ul>
+        <li><input type="checkbox" name="event" value="birthday"> День рождения</li>
+        <li><input type="checkbox" name="event" value="wedding"> Свадьба</li>
+        <li><input type="checkbox" name="event" value="gender-cake"> Гендер-торт</li>
+        <li><input type="checkbox" name="event" value="graduation"> Выпускной</li>
+      </ul>
+    </div>
+    <div class="actions">
+      <button  id="apply-filters" type="button">Применить фильтры</button>
+      <button id="reset-filters" type="button">Сбросить фильтры</button>
+    </div>
+  </div>
+    <div class="content">
+      <div class="design">
+        
+            <a href="notwork.html"><img src="img/self_design.jpg" alt="Создание торта по вашему дизайну" width="600" height="300">
+            <span>Хотите создать торт по своему дизайну? Создайте здесь!</span></a>
+      </div>
+      <div class="products-grid">
+        <div class="product-card">
+          
+            <div class="product-image"><img src="img/cake_1.jpg" alt="Бенто торт Миньон" width="200" height="200"></div>
+            <div class="product-info"><a href="product_bento.html" class="product-title">Бенто торт Миньон</a>
+            <p class="product-price">1200 руб.</p>
+          </div>
+          <button class="btn-cart" onclick="location.href='product_bento.html'">В корзину</button>
+        
+		</div>
+        <div class="product-card">
+          
+            <div class="product-image"><img src="img/cake_2.jpg" alt="Меренговый рулет с малиной" width="200" height="200"></div>
+            <div class="product-info"><a href="product_merenga.html" class="product-title">Меренговый рулет с малиной</a>
+            <p  class="product-price">600 руб.</p>
+          </div>
+          <button class="btn-cart" onclick="location.href='product_merenga.html'">В корзину</button>
+		  
+        </div>
+        <div class="product-card">
+          
+            <div class="product-image"><img src="img/cake_3.jpg" alt="Торт с бантом" width="200" height="200"></div>
+            <div class="product-info"><a href="notwork.html" class="product-title">Торт с бантом</a>
+            <p  class="product-price">2500 руб.</p>
+          </div>
+          <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button></div>
+        
+        <div class="product-card">
+          
+            <div class="product-image"><img src="img/teacher_promo.jpg" alt="Торт ко дню учителя" width="200" height="200"></div>
+            <div class="product-info"><a href="notwork.html" class="product-title">Торт ко дню учителя</a>
+            <p  class="product-price">2500 руб.</p>
+          </div>
+          <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button></div>
+        
+        <div class="product-card">
+          
+            <div class="product-image"><img src="img/cake_4.jpg" alt="Гендер торт" width="200" height="200"></div>
+            <div class="product-info"><a href="notwork.html" class="product-title">Гендер торт</a>
+            <p class="product-price">2600 руб.</p>
+          </div>
+          <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button></div>
+        
+        <div class="product-card">
+          
+            <div class="product-image"><img src="img/cake_5.jpg" alt="Зефир Завитки" width="200" height="200"></div>
+            <div class="product-info"><a href="product_marshmallow.html" class="product-title">Зефир Завитки</a>
+            <p class="product-price">40 руб.</p></div>
+          
+          <button class="btn-cart" onclick="location.href='product_marshmallow.html'">В корзину</button>
+        </div>
+        <div class="product-card">
+          
+            <div class="product-image"><img src="img/cake_6.jpg" alt="Капкейки с инжиром" width="200" height="200"></div>
+            <div class="product-info"><a href="product_capcake.html" class="product-title">Капкейки с инжиром</a>
+            <p class="product-price">350 руб.</p></div>
+          
+          <button class="btn-cart" onclick="location.href='product_capcake.html'">В корзину</button>
+        </div>
+        <div class="product-card">
+          
+            <div class="product-image"><img src="img/cake_7.jpg" alt="Торт Денежный" width="200" height="200"></div>
+            <div class="product-info"><a href="notwork.html" class="product-title">Торт Денежный</a>
+            <p class="product-price">2500 руб.</p></div>
+          
+          <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+        </div>
+        <div class="product-card">
+          
+            <div class="product-image"><img src="img/cake_8.jpg" alt="Бенто торт Маме с цветами" width="200" height="200"></div>
+            <div class="product-info"><a href="notwork.html" class="product-title">Бенто торт Маме с цветами</a>
+            <p class="product-price">1500 руб.</p></div>
+          
+          <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+        </div>
+        <div class="product-card">
+          
+            <div class="product-image"><img src="img/cake_9.jpg" alt="Торт свадебный жемчуг" width="200" height="200"></div>
+            <div class="product-info"><a href="notwork.html" class="product-title">Торт свадебный жемчуг</a>
+            <p class="product-price">10000 руб.</p></div>
+          
+          <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+        </div>
+        <div class="product-card">
+          
+            <div class="product-image"><img src="img/cake_10.jpg" alt="Пион из зефира" width="200" height="200"></div>
+            <div class="product-info"><a href="notwork.html" class="product-title">Пион из зефира</a>
+            <p class="product-price">750 руб.</p> </div>
+          
+          <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+        </div>
+        <div class="product-card">
+          
+            <div class="product-image"><img src="img/cake_11.jpg" alt="Капкейки Ромашка" width="200" height="200"></div>
+            <div class="product-info"><a href="notwork.html"  class="product-title">Капкейки Ромашка</a>
+            <p class="product-price">1000 руб.</p>
+          </div>
+          <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+        
+      </div>
+	          <div class="product-card hidden">
+		  <div class="product-image">
+              <img src="img/popular_1.jpg" alt="Торт с ягодами и конфетами" width="250" height="250"> </div>
+              <div class="product-info">
+			  <a href="notwork.html" class="product-title">Торт с ягодами и конфетами</a>
+                <p class="product-price">2500 руб.</p>
+              </div>
+              <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+          </div>
+		            <div class="product-card hidden">
+		  <div class="product-image">
+              <img src="img/popular_2.jpg" alt="Торт с бантиками" width="250" height="250"> </div>
+              <div class="product-info">
+			  <a href="product.html" class="product-title">Торт с бантиками</a>
+                <p class="product-price">2500 руб.</p>
+              </div>
+              <button class="btn-cart" onclick="location.href='product.html'">В корзину</button>
+          </div>
+		   <div class="product-card hidden">
+		  <div class="product-image">
+              <img src="img/popular_3.jpg" alt="Торт с ягодами" width="250" height="250"> </div>
+              <div class="product-info">
+			  <a href="notwork.html" class="product-title">Торт с ягодами и конфетами</a>
+                <p class="product-price">2500 руб.</p>
+              </div>
+              <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+          </div>
+          <div class="product-card hidden">
+		  <div class="product-image">
+              <img src="img/popular_4.jpg" alt="Трайфлы &quot;Красный бархат&quot;" width="250" height="250"></div>
+              <div class="product-info">
+			  <a href="product_trifle.html" class="product-title">Трайфлы &quot;Красный бархат&quot;</a>
+                <p class="product-price">300 руб.</p>
+              </div>
+              <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+          </div>
+		            <div class="product-card hidden">
+		  		  <div class="product-image"><img src="img/new_1.jpg" alt="Торт с короной" width="250" height="250"></div>
+              <div class="product-info">
+			  <a href="notwork.html" class="product-title">Торт с короной</a>
+                <p class="product-price">2800 руб.</p>
+              </div>
+            
+              <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+          </div>
+          <div class="product-card hidden">
+            <div class="product-image">
+              <img src="img/new_2.jpg" alt="Вафельный торт" width="250" height="250"></div>
+              <div class="product-info">
+				<a href="notwork.html" class="product-title">Вафельный торт</a>
+                <p class="product-price">2500 руб.</p>
+              </div>
+            
+              <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+          </div>
+          <div class="product-card hidden">
+              <div class="product-image"><img src="img/new_3.jpg" alt="Торт Сердце перевернутый" width="250" height="250"></div>
+              <div class="product-info">
+			  <a href="notwork.html" class="product-title">Торт Сердце перевернутый</a>
+              <p class="product-price">2500 руб.</p>
+              </div>
+              <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+          </div>
+          <div class="product-card hidden">
+            <div class="product-image">
+              <img src="img/new_4.jpg" alt="Торт с сухоцветами" width="250" height="250"></div>
+              <div class="product-info">
+			  <a href="notwork.html" class="product-title">Торт с сухоцветами</a>
+                <p class="product-price">2500 руб.</p>
+              </div>
+            
+              <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+          </div>
+		     <div class="product-card hidden"><div class="product-image">
+              <img src="img/bento_barash.jpg" alt="Торт Смешарик Бараш" width="250" height="250"></div>
+              <div class="product-info"><a href="notwork.html" class="product-title">Торт Смешарик Бараш</a>
+                <p class="product-price">2500 руб.</p>
+				</div>
+              <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+          </div>
+          <div class="product-card hidden">
+            <div class="product-image">
+              <img src="img/cake_minion2.jpg" alt="Торт Миньон" width="250" height="250"></div>
+              <div class="product-info"><a href="notwork.html" class="product-title">Торт Миньон</a>
+              <p class="product-price">2500 руб.</p>
+              </div>
+				<button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+          </div>
+          <div class="product-card hidden">
+            <div class="product-image">
+              <img src="img/cake_spongbob.jpg" alt="Торт Губка Боб" width="250" height="250"></div>
+              <div class="product-info"><a href="notwork.html" class="product-title">Торт Губка Боб</a>
+                <p class="product-price">2500 руб.</p>
+              </div>
+			<button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>	
+          </div>
+		   <div class="product-card hidden">
+             <div class="product-image">
+              <img src="img/similar_1.jpg" alt="Торт Ламбет розовый" width="250" height="250"></div>
+              <div class="product-info"><a href="notwork.html" class="product-title">Торт Ламбет розовый</a>
+                <p class="product-price">2500 руб.</p>
+				</div>
+              <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+          </div>
+          <div class="product-card hidden">
+             <div class="product-image">
+              <img src="img/similar_2.jpg" alt="Торт Сердце с бантиками" width="250" height="250"></div>
+              <div class="product-info"><a href="notwork.html" class="product-title">Торт Сердце с бантиками</a>
+              <p class="product-price">2500 руб.</p>
+              </div>
+
+              <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+            </div>
+			 <div class="product-card hidden">
+             <div class="product-image">
+              <img src="img/cake_promo.jpg" alt="Торт Классика с вишней" width="250" height="250"></div>
+              <div class="product-info"><a href="notwork.html" class="product-title">Торт Классика с вишней</a>
+              <p class="product-price">300 руб.</p>
+              </div>
+
+              <button class="btn-cart" onclick="location.href='notwork.html'">В корзину</button>
+          </div>
+	  </div>
+      <div class="load-more">
+        <button type="button">Показать еще</button>
+      </div>
+    
+  </div>
+  </div>
+  </main>
+  <footer>
+  <div class="footer-block">
+      <p class="footer-title">Контакты</p>
+      <address class="footer-address">
+        <p>Телефон: +7 (937) 123-45-67</p>
+        <p>Email: info@toosweet.com</p>
+      </address>
+	 </div>
+	 <div class="footer-block">
+      <p class="footer-title">Адрес</p>
+      <address class="footer-address">
+        <p>г. Самара, Московское шоссе, д. 34</p>
+      </address>
+	  </div>
+      <div class="footer-block">  
+	  <p class="footer-title">Мы в социальных сетях</p>
+      <div class="footer-address">
+        <p>Instagram: <a href="https://instagram.com/toosweet">toosweet</a></p>
+        <p>Telegram: <a href="https://t.me/toosweet">toosweet</a></p>
+        <p>VK: <a href="https://vk.com/toosweet">toosweet</a></p>
+      </div>
+	  </div>
+	  
+  </footer>
+  <script>
+document.addEventListener('DOMContentLoaded', () => {
+  const grid = document.querySelector('.products-grid');
+  const loadMoreBtn = document.querySelector('.load-more');
+  const hiddenItems = document.querySelectorAll('.product-card.hidden');
+  const itemsPerLoad = 12;  // ← ПО 12 ЗА РАЗ
+
+  let currentIndex = 0;
+
+  const showNextBatch = () => {
+    // Берём следующие 12 скрытых карточек
+    const batch = Array.from(hiddenItems).slice(currentIndex, currentIndex + itemsPerLoad);
+
+    batch.forEach((item, i) => {
+      item.classList.remove('hidden'); // display: flex
+      setTimeout(() => {
+        item.classList.add('visible'); // анимация появления
+      }, i * 80); // по очереди, с задержкой
+    });
+
+    currentIndex += itemsPerLoad;
+
+    // Скрываем кнопку, если больше нет
+    if (currentIndex >= hiddenItems.length) {
+      loadMoreBtn.classList.add('hidden');
+    }
+  };
+
+  // Клик по кнопке
+  if (loadMoreBtn) {
+    loadMoreBtn.addEventListener('click', showNextBatch);
+  }
+
+  // Показать первую порцию при загрузке (если все изначально .hidden)
+  // showNextBatch();
+});
+  </script>
+</body>
+</html>

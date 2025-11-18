@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name ="description" content="Домашняя выпечка с доставкой в Самаре. Производство тортов на заказ, бенто-тортов, трайфлов и капкейков, меренговых рулетов, изделий из зефира.">
+	<title>Кондитерская tooSweet - Форма ввода товаров</title>
+	<link rel="stylesheet" href="css/styles.css">
+	<link rel="stylesheet" href="css/form.css">
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+      <a href="index.html">
+        <img src="img/logo.png" alt="Логотип кондитерской" width="150" height="100">
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">О нас</a></li>
+          <li><a href="notwork.html">Акции</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="notwork.html">Доставка</a></li>
+          <li><a href="notwork.html">Контакты</a></li>
+          <li><a href="notwork.html">FAQ</a></li>
+          <li><a href="cart.html"><img src="img/cart.png" alt="Корзина" width="45" height="45"></a></li>
+        </ul>
+      </nav>
+    </header>
+  <main class="form-page">
+  <h1>Добавить новые кондитерские изделия</h1>
+    <form method="post" action="/add_product">
+	   <div class="form-group">
+        <h2>Название кондитерского изделия</h2>
+        <input type="text" name="name" maxlength="100" placeholder="Введите название десерта" required>
+        <span class="help-text">До 100 символов.</span>
+        <span class="error-msg"></span>
+      </div>
+	    <div class="form-group">
+        <h2>Фотография кондитерского изделия</h2>
+        <input type="file" name="photos" accept="image/*" multiple>
+        <span class="help-text">JPG, PNG, до 5 МБ. Максимум 5 фото.</span>
+        <span class="error-msg"></span>
+        <div class="preview-container"></div>
+      </div>
+      <div class="form-group">
+        <h2>Категория кондитерского изделия</h2>
+        <select name="category" required>
+          <option value="" disabled selected>Выберите категорию</option>
+          <option value="cake">Торт</option>
+          <option value="bento">Бенто</option>
+          <option value="merenga">Меренговый рулет</option>
+          <option value="trifle">Трайфл</option>
+          <option value="cupcake">Капкейк</option>
+          <option value="marshmallow">Зефир</option>
+        </select>
+        <span class="error-msg"></span>
+      </div>
+
+      <div class="form-group">
+        <h2>Дополнительные категории выпечки</h2>
+        <p>Выберите несколько вариантов:</p>
+		<div class="checkbox-group">
+        <label><input type="checkbox" name="filter" value="woman"> Женщине</label><br>
+        <label><input type="checkbox" name="filter" value="man"> Мужчине</label><br>
+        <label><input type="checkbox" name="filter" value="mom"> Маме</label><br>
+        <label><input type="checkbox" name="filter" value="kids"> Детям</label><br>
+        <label><input type="checkbox" name="filter" value="teacher"> Учителю</label><br>
+        <label><input type="checkbox" name="filter" value="birthday"> День рождения</label><br>
+        <label><input type="checkbox" name="filter" value="wedding"> Свадьба</label><br>
+        <label><input type="checkbox" name="filter" value="gender-cake"> Гендер-торт</label><br>
+        <label><input type="checkbox" name="filter" value="graduation"> Выпускной</label>
+      </div></div>
+
+    <div class="form-group">
+        <h2>Цена кондитерского изделия</h2>
+        <input type="number" name="price" min="1" placeholder="Введите цену в рублях" required>
+        <span class="help-text">Только цифры, без копеек.</span>
+        <span class="error-msg"></span>
+      </div>
+
+    <div class="form-group">
+        <h2>Описание кондитерского изделия</h2>
+        <textarea name="description" rows="5" maxlength="1000" placeholder="Введите описание десерта" required></textarea>
+        <span class="help-text">До 1000 символов.</span>
+        <span class="error-msg"></span>
+    </div>
+    <div class="form-group">
+      <h2>Внешний вид и оформление</h2>
+      <textarea name="appearance" rows="4" maxlength="1000" placeholder="Опишите внешний вид" required></textarea>
+      <span class="help-text">До 1000 символов.</span>
+      <span class="error-msg"></span>
+    </div>
+    <div class="form-group">
+      <h2>Состав оформления</h2>
+      <textarea name="decoration" rows="4" maxlength="800" required></textarea>
+      <span class="help-text">До 800 символов.</span>
+      <span class="error-msg"></span>
+    </div>
+
+      <button type="submit" class="btn-submit">Добавить товар</button>
+    </form>
+  </main>
+  <footer>
+  <div class="footer-block">
+      <p class="footer-title">Контакты</p>
+      <address class="footer-address">
+        <p>Телефон: +7 (937) 123-45-67</p>
+        <p>Email: info@toosweet.com</p>
+      </address>
+	 </div>
+	 <div class="footer-block">
+      <p class="footer-title">Адрес</p>
+      <address class="footer-address">
+        <p>г. Самара, Московское шоссе, д. 34</p>
+      </address>
+	  </div>
+      <div class="footer-block">  
+	  <p class="footer-title">Мы в социальных сетях</p>
+      <div class="footer-address">
+        <p>Instagram: <a href="https://instagram.com/toosweet">toosweet</a></p>
+        <p>Telegram: <a href="https://t.me/toosweet">toosweet</a></p>
+        <p>VK: <a href="https://vk.com/toosweet">toosweet</a></p>
+      </div>
+	  </div>
+	  
+  </footer>
+  <script>
+// admin-product.js — финальная, стабильная, без съездов
+document.addEventListener('DOMContentLoaded', () => {
+  const form = document.querySelector('form');
+  if (!form) return;
+
+  // === ПОЛЯ ===
+  const inputs = {
+    name: form.querySelector('input[name="name"]'),
+    photos: form.querySelector('input[name="photos"]'),
+    category: form.querySelector('select[name="category"]'),
+    price: form.querySelector('input[name="price"]'),
+    description: form.querySelector('textarea[name="description"]'),
+    appearance: form.querySelector('textarea[name="appearance"]'),
+    decoration: form.querySelector('textarea[name="decoration"]')
+  };
+
+  // === ОШИБКИ ===
+  const errors = {
+    name: inputs.name.parentElement.querySelector('.error-msg'),
+    photos: inputs.photos.parentElement.querySelector('.error-msg'),
+    category: inputs.category.parentElement.querySelector('.error-msg'),
+    price: inputs.price.parentElement.querySelector('.error-msg'),
+    description: inputs.description.parentElement.querySelector('.error-msg'),
+    appearance: inputs.appearance.parentElement.querySelector('.error-msg'),
+    decoration: inputs.decoration.parentElement.querySelector('.error-msg')
+  };
+
+  // === УТИЛИТЫ ===
+  const showError = (input, msg) => {
+    const group = input.closest('.form-group');
+    const errorEl = group.querySelector('.error-msg');
+    group.classList.add('error');
+    errorEl.textContent = msg;
+    errorEl.classList.add('show');
+  };
+
+  const clearError = (input) => {
+    const group = input.closest('.form-group');
+    const errorEl = group.querySelector('.error-msg');
+    group.classList.remove('error');
+    errorEl.classList.remove('show');
+    errorEl.textContent = '';
+  };
+
+  // === ВАЛИДАТОРЫ ===
+  const isValid = {
+    name: () => inputs.name.value.trim().length > 0,
+    price: () => {
+      const val = inputs.price.value;
+      const num = parseInt(val, 10);
+      return val && num >= 1;
+    },
+    category: () => inputs.category.value !== '',
+    description: () => inputs.description.value.trim().length > 0,
+    appearance: () => inputs.appearance.value.trim().length > 0,
+    decoration: () => inputs.decoration.value.trim().length > 0,
+    photos: () => {
+      const files = inputs.photos.files;
+      return files.length >= 1 && files.length <= 5;
+    }
+  };
+
+  // === АВТООЧИСТКА ПРИ ВВОДЕ (все поля) ===
+  const autoClear = (input, validator) => {
+    const event = input.tagName === 'SELECT' ? 'change' : 'input';
+    input.addEventListener(event, () => {
+      if (validator()) clearError(input);
+    });
+  };
+
+  autoClear(inputs.name, isValid.name);
+  autoClear(inputs.price, isValid.price);
+  autoClear(inputs.category, isValid.category);
+  autoClear(inputs.description, isValid.description);
+  autoClear(inputs.appearance, isValid.appearance);
+  autoClear(inputs.decoration, isValid.decoration);
+
+  // === ПРЕВЬЮ + ФОТО ===
+  inputs.photos.addEventListener('change', () => {
+    const container = inputs.photos.parentElement.querySelector('.preview-container');
+    container.innerHTML = '';
+    const files = Array.from(inputs.photos.files).slice(0, 5);
+
+    files.forEach(file => {
+      const reader = new FileReader();
+      reader.onload = e => {
+        const img = document.createElement('img');
+        img.src = e.target.result;
+        container.appendChild(img);
+      };
+      reader.readAsDataURL(file);
+    });
+
+    isValid.photos() ? clearError(inputs.photos) : showError(inputs.photos, files.length === 0 ? 'Загрузите фото' : 'Максимум 5 фото');
+  });
+
+  // === ЦЕНА: ТОЛЬКО ЦИФРЫ, ОТ 1 ===
+  inputs.price.addEventListener('input', () => {
+    let val = inputs.price.value.replace(/[^0-9]/g, '');
+    inputs.price.value = val;
+
+    if (isValid.price()) {
+      clearError(inputs.price);
+    } else if (val === '') {
+      showError(inputs.price, 'Введите цену');
+    } else {
+      showError(inputs.price, 'Цена от 1 рубля');
+    }
+  });
+
+  // === BLUR: "Поле обязательно" ===
+  [inputs.name, inputs.price, inputs.category, inputs.description, inputs.appearance, inputs.decoration].forEach(input => {
+    input.addEventListener('blur', () => {
+      if (!input.value.trim()) {
+        showError(input, 'Поле обязательно');
+      }
+    });
+  });
+
+  // === SUBMIT ===
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    let ok = true;
+
+    if (!isValid.name()) { showError(inputs.name, 'Введите название'); ok = false; }
+    if (!isValid.price()) { showError(inputs.price, inputs.price.value ? 'Цена от 1 рубля' : 'Введите цену'); ok = false; }
+    if (!isValid.category()) { showError(inputs.category, 'Выберите категорию'); ok = false; }
+    if (!isValid.description()) { showError(inputs.description, 'Введите описание'); ok = false; }
+    if (!isValid.appearance()) { showError(inputs.appearance, 'Введите внешний вид'); ok = false; }
+    if (!isValid.decoration()) { showError(inputs.decoration, 'Введите состав'); ok = false; }
+    if (!isValid.photos()) { showError(inputs.photos, inputs.photos.files.length === 0 ? 'Загрузите фото' : 'Максимум 5 фото'); ok = false; }
+
+    if (ok) {
+      const toast = Object.assign(document.createElement('div'), {
+        textContent: 'Товар успешно добавлен!',
+        style: 'position:fixed;top:20px;right:20px;z-index:10000;background:#28a745;color:#fff;padding:12px 20px;border-radius:8px;opacity:0;transition:opacity .3s;font-size:0.9rem;'
+      });
+      document.body.appendChild(toast);
+      requestAnimationFrame(() => toast.style.opacity = '1');
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        setTimeout(() => toast.remove(), 300);
+      }, 2000);
+    }
+  });
+});
+</script>
+</body>
+</html>
